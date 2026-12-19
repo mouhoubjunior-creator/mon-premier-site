@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menuiserie Premium | Artisan Menuisier</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5ef;
+    color: #24211e;
+}
+
+header {
+    background: #171512;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #c99a5b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c99a5b;
+}
+
+.hero {
+    min-height: 550px;
+    background: linear-gradient(#0008, #0008),
+    url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #bd8950;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #956536;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.services, .gallery, .prices {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #0001;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #9b6a3d;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.price {
+    color: #a46c37;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.about {
+    background: #eae2d6;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.9;
+    color: #555;
+}
+
+.contact {
+    text-align: center;
+    background: #211d18;
+    color: white;
+}
+
+.contact p {
+    margin: 20px 0;
+    color: #ddd;
+}
+
+footer {
+    background: #12100e;
+    text-align: center;
+    color: #aaa;
+    padding: 25px;
+    font-size: 14px;
+}
+
+.whatsapp {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: #25D366;
+    color: white;
+    padding: 16px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px #0003;
+    z-index: 200;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BOIS & DESIGN</div>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#galerie">Réalisations</a>
+        <a href="#prix">Prix</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- ACCUEIL -->
+<div class="hero" id="accueil">
+    <div class="hero-content">
+        <h1>Votre menuiserie, notre passion</h1>
+        <p>
+            Nous créons des meubles et des espaces uniques.
+            Qualité, élégance et travail artisanal pour votre maison.
+        </p>
+        <a href="#contact" class="btn">Demander un devis</a>
+    </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2 class="section-title">Nos services</h2>
+    <p class="subtitle">Des créations sur mesure pour vos besoins</p>
+
+    <div class="services">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800">
+            <div class="card-content">
+                <h3>Cuisines modernes</h3>
+                <p>Fabrication et installation de cuisines personnalisées.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800">
+            <div class="card-content">
+                <h3>Dressings</h3>
+                <p>Dressings et placards adaptés à votre espace.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800">
+            <div class="card-content">
+                <h3>Portes en bois</h3>
+                <p>Portes élégantes et fabrication personnalisée.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALERIE -->
+<section id="galerie">
+    <h2 class="section-title">Nos réalisations</h2>
+    <p class="subtitle">Découvrez quelques inspirations de menuiserie</p>
+
+    <div class="gallery">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800">
+            <div class="card-content"><h3>Cuisine élégante</h3></div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800">
+            <div class="card-content"><h3>Mobilier moderne</h3></div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800">
+            <div class="card-content"><h3>Décoration intérieure</h3></div>
+        </div>
+    </div>
+</section>
+
+<!-- PRIX -->
+<section id="prix">
+    <h2 class="section-title">Nos tarifs</h2>
+    <p class="subtitle">Exemples de prix indicatifs en dinars algériens</p>
+
+    <div class="prices">
+        <div class="card">
+            <div class="card-content">
+                <h3>Placard sur mesure</h3>
+                <p>Fabrication selon vos dimensions.</p>
+                <div class="price">À partir de 25 000 DA</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>Cuisine moderne</h3>
+                <p>Conception et installation personnalisées.</p>
+                <div class="price">À partir de 120 000 DA</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>Porte en bois</h3>
+                <p>Fabrication selon le modèle choisi.</p>
+                <div class="price">À partir de 18 000 DA</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- À PROPOS -->
+<section class="about">
+    <h2 class="section-title">À propos de nous</h2>
+    <p>
+        BOIS & DESIGN est spécialisé dans la menuiserie et la
+        fabrication de meubles sur mesure. Notre objectif est
+        de transformer vos idées en réalisations élégantes,
+        solides et durables.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Contactez-nous</h2>
+    <p>Vous avez un projet ? Parlons-en !</p>
+    <a class="btn"
+       href="https://wa.me/213XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20un%20devis"
+       target="_blank">
+       Contacter sur WhatsApp
+    </a>
+</section>
+
+<footer>
+    © 2026 BOIS & DESIGN - Tous droits réservés.
+</footer>
+
+<!-- BOUTON WHATSAPP FLOTTANT -->
+<a class="whatsapp"
+   href="https://wa.me/213XXXXXXXXX"
+   target="_blank">
+   WhatsApp
+</a>
+
+</body>
+</html>
