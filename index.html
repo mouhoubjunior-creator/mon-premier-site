@@ -4,206 +4,137 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Menuiserie Moderne</title>
-
+<title>Touch de Bois</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
+* { box-sizing: border-box; }
 body {
-  background: #f5f3ef;
-  color: #29231d;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f3ed;
+  color: #30251d;
 }
-
 header {
-  background: #30251d;
+  background: #493326;
   color: white;
-  padding: 25px;
   text-align: center;
+  padding: 35px 15px;
 }
-
-header h1 {
-  font-size: 30px;
-}
-
-nav {
-  background: #49372a;
-  padding: 15px;
-  text-align: center;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 12px;
-  font-weight: bold;
-}
-
-.hero {
-  padding: 75px 20px;
-  text-align: center;
-  background: #d9c5a8;
-}
-
-.hero h2 {
-  font-size: 35px;
-  margin-bottom: 15px;
-}
-
-section {
-  padding: 45px 20px;
-  text-align: center;
-}
-
-h2 {
-  margin-bottom: 25px;
-}
-
-.gallery {
+header h1 { margin: 0; font-size: 36px; }
+header p { margin-bottom: 0; }
+h2 { text-align: center; margin: 30px 0; }
+.products {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-  max-width: 1100px;
-  margin: auto;
-}
-
-.card {
-  background: white;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 1000px;
   padding: 15px;
-  border-radius: 12px;
-  box-shadow: 0 3px 12px #0002;
-}
-
-.card img {
-  width: 100%;
-  height: 190px;
-  object-fit: cover;
-  border-radius: 8px;
-}
-
-.price {
-  color: #95602f;
-  font-size: 21px;
-  font-weight: bold;
-  margin-top: 10px;
-}
-
-.price-list {
-  max-width: 650px;
   margin: auto;
+}
+.product {
   background: white;
-  padding: 25px;
   border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 3px 12px #00000015;
 }
-
-.price-list p {
-  padding: 14px;
-  border-bottom: 1px solid #ddd;
+.product img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
 }
-
-button {
-  background: #95602f;
-  color: white;
-  padding: 14px 25px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  margin-top: 20px;
+.product h3 { margin: 12px 5px 5px; }
+.price {
+  color: #9b5d2e;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 8px;
 }
-
+.contact {
+  text-align: center;
+  padding: 35px 15px;
+}
 .whatsapp {
   display: inline-block;
-  background: #20b85a;
+  background: #168b50;
   color: white;
-  padding: 15px 25px;
-  border-radius: 8px;
   text-decoration: none;
-  margin-top: 20px;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-weight: bold;
 }
-
 footer {
-  background: #30251d;
+  background: #493326;
   color: white;
-  padding: 25px;
   text-align: center;
+  padding: 18px;
+}
+@media (max-width: 550px) {
+  .products { grid-template-columns: 1fr; }
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <h1>Menuiserie Moderne</h1>
-  <p>La qualité et l'élégance du bois</p>
+  <h1>Touch de Bois</h1>
+  <p>Des meubles qui donnent du style à votre maison</p>
 </header>
 
-<nav>
-  <a href="#accueil">Accueil</a>
-  <a href="#photos">Nos réalisations</a>
-  <a href="#prix">Nos prix</a>
-  <a href="#contact">Contact</a>
-</nav>
+<h2>Nos meubles</h2>
 
-<div class="hero" id="accueil">
-  <h2>Bienvenue chez nous</h2>
-  <p>Fabrication de meubles, portes, cuisines et décoration en bois.</p>
-</div>
+<section class="products">
 
-<section id="photos">
-  <h2>Nos réalisations</h2>
+  <article class="product">
+    <img src="photo1.jpg" alt="Meuble 1">
+    <h3>Meuble 1</h3>
+    <p class="price">1600 DA</p>
+  </article>
 
-  <div class="gallery">
+  <article class="product">
+    <img src="photo2.jpg" alt="Meuble 2">
+    <h3>Meuble 2</h3>
+    <p class="price">1500 DA</p>
+  </article>
 
-    <div class="card">
-      <img src="photo1.jpg" alt="Cuisine en bois">
-      <h3>Cuisine moderne</h3>
-      <p class="price">À partir de 80 000 DA</p>
-    </div>
+  <article class="product">
+    <img src="photo3.jpg" alt="Meuble 3">
+    <h3>Meuble 3</h3>
+    <p class="price">1000 DA</p>
+  </article>
 
-    <div class="card">
-      <img src="photo2.jpg" alt="Armoire">
-      <h3>Armoire</h3>
-      <p class="price">À partir de 35 000 DA</p>
-    </div>
+  <article class="product">
+    <img src="photo4.jpg" alt="Meuble 4">
+    <h3>Meuble 4</h3>
+    <p class="price">1500 DA</p>
+  </article>
 
-    <div class="card">
-      <img src="photo3.jpg" alt="Porte en bois">
-      <h3>Porte en bois</h3>
-      <p class="price">À partir de 25 000 DA</p>
-    </div>
+  <article class="product">
+    <img src="photo5.jpg" alt="Meuble 5">
+    <h3>Meuble 5</h3>
+    <p class="price">2000 DA</p>
+  </article>
 
-  </div>
+  <article class="product">
+    <img src="photo6.jpg" alt="Deux étagères">
+    <h3>Deux étagères</h3>
+    <p class="price">Grande : 2500 DA / Petite : 1500 DA</p>
+  </article>
+
 </section>
 
-<section id="prix">
-  <h2>Nos tarifs</h2>
-
-  <div class="price-list">
-    <p>Cuisine : À partir de 80 000 DA</p>
-    <p>Armoire : À partir de 35 000 DA</p>
-    <p>Porte : À partir de 25 000 DA</p>
-    <p>Table : À partir de 15 000 DA</p>
-    <p>Meuble TV : À partir de 20 000 DA</p>
-  </div>
-</section>
-
-<section id="contact">
+<section class="contact">
   <h2>Contactez-nous</h2>
-  <p>Pour commander ou demander un devis :</p>
-
+  <p>Pour commander ou demander des informations :</p>
   <a class="whatsapp"
-     href="https://wa.me/213XXXXXXXXX"
+     href="https://wa.me/213673792020"
      target="_blank">
-     Contacter sur WhatsApp
+    Contacter sur WhatsApp
   </a>
 </section>
 
 <footer>
-  <p>© 2026 Menuiserie Moderne - Tous droits réservés</p>
+  © 2026 Touch de Bois - Tous droits réservés
 </footer>
 
 </body>
