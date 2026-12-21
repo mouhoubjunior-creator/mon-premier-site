@@ -2,212 +2,211 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Touch de Bois</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Touch de Bois</title>
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #f5f1eb;
-      color: #30251e;
-    }
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    header {
-      background: #38271d;
-      color: white;
-      text-align: center;
-      padding: 35px 15px;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f1eb;
+  color: #30251e;
+}
 
-    header h1 {
-      font-size: 36px;
-      margin-bottom: 10px;
-    }
+header {
+  background: #38271d;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
 
-    header p {
-      font-size: 17px;
-    }
+header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
 
-    .intro {
-      text-align: center;
-      padding: 30px 15px 10px;
-    }
+.intro {
+  text-align: center;
+  padding: 30px 15px 10px;
+}
 
-    .intro h2 {
-      font-size: 27px;
-      margin-bottom: 10px;
-    }
+.intro h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
 
-    .products {
-      max-width: 1200px;
-      margin: auto;
-      padding: 25px 18px 45px;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 25px;
-    }
+.products {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px 18px 45px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
 
-    .product {
-      background: white;
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.10);
-      text-align: center;
-      padding-bottom: 22px;
-    }
+.product {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+  text-align: center;
+  padding-bottom: 22px;
+}
 
-    .product img {
-      width: 100%;
-      height: 360px;
-      object-fit: contain;
-      background: #eee9e2;
-      display: block;
-    }
+.product img {
+  width: 100%;
+  height: 360px;
+  object-fit: contain;
+  background: #eee9e2;
+  display: block;
+}
 
-    .product h3 {
-      font-size: 22px;
-      margin: 18px 10px 8px;
-    }
+.product h3 {
+  font-size: 22px;
+  margin: 18px 10px 8px;
+}
 
-    .price {
-      color: #96613a;
-      font-size: 21px;
-      font-weight: bold;
-      margin: 8px;
-    }
+.price {
+  color: #96613a;
+  font-size: 21px;
+  font-weight: bold;
+  margin: 12px;
+}
 
-    .sizes {
-      display: flex;
-      justify-content: center;
-      gap: 25px;
-      flex-wrap: wrap;
-      padding: 10px;
-    }
+.sizes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 10px;
+}
 
-    .size {
-      background: #f5f1eb;
-      border-radius: 10px;
-      padding: 12px;
-      min-width: 125px;
-    }
+.size {
+  background: #f5f1eb;
+  border-radius: 10px;
+  padding: 15px;
+  min-width: 125px;
+}
 
-    .size strong {
-      display: block;
-      margin-bottom: 7px;
-    }
+.size strong {
+  display: block;
+  margin-bottom: 8px;
+}
 
-    .whatsapp {
-      display: block;
-      width: fit-content;
-      margin: 12px auto 0;
-      padding: 13px 22px;
-      background: #168b48;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
-    }
+.whatsapp {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 13px 22px;
+  background: #168b48;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
 
-    footer {
-      background: #38271d;
-      color: white;
-      text-align: center;
-      padding: 22px;
-    }
+footer {
+  background: #38271d;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
 
-    @media (max-width: 650px) {
-      header h1 {
-        font-size: 29px;
-      }
+@media (max-width: 650px) {
+  header h1 {
+    font-size: 29px;
+  }
 
-      .products {
-        grid-template-columns: 1fr;
-      }
+  .products {
+    grid-template-columns: 1fr;
+  }
 
-      .product img {
-        height: 300px;
-      }
-    }
-  </style>
+  .product img {
+    height: 300px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>Touch de Bois</h1>
-    <p>Des meubles qui donnent du style à votre maison</p>
-  </header>
+<header>
+  <h1>Touch de Bois</h1>
+  <p>Des meubles qui donnent du style à votre maison</p>
+</header>
 
-  <section class="intro">
-    <h2>Nos meubles</h2>
-    <p>Découvrez nos modèles et leurs prix.</p>
-  </section>
+<section class="intro">
+  <h2>Nos meubles</h2>
+  <p>Découvrez nos modèles et leurs prix.</p>
+</section>
 
-  <main class="products">
+<main class="products">
 
-    <article class="product">
-      <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32%20(3).jpeg" alt="Meuble 1">
-      <h3>Meuble 1</h3>
-      <p class="price">1 500 DA</p>
-      <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
-    </article>
+  <article class="product">
+    <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32%20(3).jpeg" alt="Meuble 1">
+    <h3>Meuble 1</h3>
+    <p class="price">1 000 DA</p>
+    <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
+  </article>
 
-    <article class="product">
-      <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32%20(1).jpeg" alt="Meuble 2">
-      <h3>Meuble 2</h3>
-      <div class="sizes">
-        <div class="size">
-          <strong>Grand</strong>
-          <span class="price">2 500 DA</span>
-        </div>
-        <div class="size">
-          <strong>Petit</strong>
-          <span class="price">1 500 DA</span>
-        </div>
+  <article class="product">
+    <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32%20(1).jpeg" alt="Meuble 2">
+    <h3>Meuble 2</h3>
+    <p class="price">1 500 DA</p>
+    <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
+  </article>
+
+  <article class="product">
+    <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32%20(4).jpeg" alt="Meuble 3">
+    <h3>Meuble 3</h3>
+    <p class="price">1 500 DA</p>
+    <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
+  </article>
+
+  <article class="product">
+    <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32.jpeg" alt="Meuble 4">
+    <h3>Meuble 4</h3>
+    <p class="price">2 000 DA</p>
+    <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
+  </article>
+
+  <article class="product">
+    <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32%20(2).jpeg" alt="Meuble 5">
+    <h3>Meuble 5</h3>
+
+    <div class="sizes">
+      <div class="size">
+        <strong>Grand</strong>
+        <span class="price">2 500 DA</span>
       </div>
-      <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
-    </article>
 
-    <article class="product">
-      <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32%20(4).jpeg" alt="Meuble 3">
-      <h3>Meuble 3</h3>
-      <p class="price">1 000 DA</p>
-      <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
-    </article>
+      <div class="size">
+        <strong>Petit</strong>
+        <span class="price">1 500 DA</span>
+      </div>
+    </div>
 
-    <article class="product">
-      <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32.jpeg" alt="Meuble 4">
-      <h3>Meuble 4</h3>
-      <p class="price">1 500 DA</p>
-      <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
-    </article>
+    <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
+  </article>
 
-    <article class="product">
-      <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.32%20(2).jpeg" alt="Meuble 5">
-      <h3>Meuble 5</h3>
-      <p class="price">2 000 DA</p>
-      <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
-    </article>
+  <article class="product">
+    <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.33.jpeg" alt="Meuble 6">
+    <h3>Meuble 6</h3>
+    <p class="price">1 600 DA</p>
+    <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
+  </article>
 
-    <article class="product">
-      <img src="WhatsApp%20Image%202026-12-21%20at%2022.24.33.jpeg" alt="Meuble 6">
-      <h3>Meuble 6</h3>
-      <p class="price">1 600 DA</p>
-      <a class="whatsapp" href="https://wa.me/213673792020">Commander sur WhatsApp</a>
-    </article>
+</main>
 
-  </main>
-
-  <footer>
-    <p>© 2026 Touch de Bois - Tous droits réservés</p>
-    <p>Contact WhatsApp : 0673792020</p>
-  </footer>
+<footer>
+  <p>© 2026 Touch de Bois</p>
+  <p>WhatsApp : 0673792020</p>
+</footer>
 
 </body>
 </html>
